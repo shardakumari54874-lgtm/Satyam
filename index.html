@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GlowCare - Skincare</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fdf6f0;
+            color: #333;
+        }
+
+        header {
+            background-color: #f8d7da;
+            padding: 20px 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+            margin: auto;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #a0522d;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #a0522d;
+        }
+
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(255, 228, 225, 0.7), rgba(255, 228, 225, 0.7)),
+                        url('https://images.unsplash.com/photo-1556228720-195a672e8a03') center/cover no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: #a0522d;
+        }
+
+        .hero p {
+            margin: 20px 0;
+            font-size: 18px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background-color: #a0522d;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #7b3f00;
+        }
+
+        section {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .products {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #f8d7da;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 768px) {
+            .products {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">GlowCare</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="hero">
+    <div>
+        <h1>Reveal Your Natural Glow</h1>
+        <p>Premium skincare products made with love and nature.</p>
+        <a href="#" class="btn">Shop Now</a>
+    </div>
+</div>
+
+<section>
+    <h2>Our Best Sellers</h2>
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908" alt="Cleanser">
+            <h3>Gentle Cleanser</h3>
+            <p>Deeply cleanses without stripping natural oils.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc" alt="Serum">
+            <h3>Vitamin C Serum</h3>
+            <p>Brightens and revitalizes your skin naturally.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a" alt="Moisturizer">
+            <h3>Hydrating Moisturizer</h3>
+            <p>Keeps your skin soft, smooth, and hydrated all day.</p>
+        </div>
+    </div>
+</section>
+
+<section style="background-color:#fff0f3;">
+    <h2>About GlowCare</h2>
+    <p>At GlowCare, we believe in natural beauty. Our products are cruelty-free, dermatologist-tested, and crafted with organic ingredients to help you achieve radiant skin.</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 GlowCare. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
